@@ -1,0 +1,101 @@
+[
+  {
+    "id": "psicologica",
+    "title": "Cuestionario de Violencia Psicológica",
+    "description": "Identifica señales de manipulación, control emocional o miedo constante.",
+    "questions": [
+      {"id":"p1","text":"¿Con qué frecuencia sientes que te hacen sentir culpable sin razón?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Sentir culpa constante por acciones pequeñas es una señal de manipulación."},
+      {"id":"p2","text":"¿Te han hecho creer que eres la causa de los problemas o discusiones?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Cuestionar tu responsabilidad todo el tiempo puede ser gaslighting."},
+      {"id":"p3","text":"¿Alguien cercano te ha hecho sentir que no vales lo suficiente?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"La desvalorización sostenida afecta la autoestima."},
+      {"id":"p4","text":"¿Te gritan o te hablan de forma hiriente durante una discusión?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Los gritos y las humillaciones son formas de violencia emocional."},
+      {"id":"p5","text":"¿Sientes miedo o ansiedad antes de hablar con cierta persona?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"El miedo anticipado es un indicador importante de riesgo."},
+      {"id":"p6","text":"¿Te hacen sentir loca, exagerada o “difícil” cuando expresas tus emociones?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Minimizar tus emociones es una forma de control emocional."},
+      {"id":"p7","text":"¿Sientes que alguien intenta controlar tus decisiones o amistades?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Controlar amistades y decisiones reduce tu autonomía."},
+      {"id":"p8","text":"¿Has sentido que te aíslan de tus amigos o familiares?","options":[{"text":"Sí, totalmente","score":3},{"text":"Un poco","score":2},{"text":"No mucho","score":1},{"text":"No","score":0}],"help":"El aislamiento es una estrategia habitual para ejercer control."},
+      {"id":"p9","text":"¿Sientes que tus logros o esfuerzos no son valorados?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"No reconocer tus logros es desvalorización emocional."},
+      {"id":"p10","text":"¿Sientes que tu bienestar emocional depende de que la otra persona esté contenta?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Depender emocionalmente puede ser señal de vínculo poco saludable."}
+    ],
+    "maxScore": 30,
+    "thresholds": {"low":0,"moderate":8,"high":16}
+  },
+
+  {
+    "id": "fisica",
+    "title": "Cuestionario de Violencia Física",
+    "description": "Detecta conductas agresivas o situaciones de riesgo físico.",
+    "questions": [
+      {"id":"f1","text":"¿Alguna vez alguien te ha empujado, golpeado o tirado objetos?","options":[{"text":"Sí, varias veces","score":3},{"text":"Alguna vez","score":2},{"text":"Muy pocas veces","score":1},{"text":"Nunca","score":0}],"help":"La repetición o gravedad aumentan el riesgo físico."},
+      {"id":"f2","text":"¿Te han sujetado o inmovilizado para obligarte a hacer algo?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"No estoy segura","score":1},{"text":"Nunca","score":0}],"help":"Ser retenida o inmovilizada es una señal grave de riesgo."},
+      {"id":"f3","text":"¿Te han amenazado con hacerte daño o con dañar a alguien que quieres?","options":[{"text":"Sí, más de una vez","score":3},{"text":"Solo una vez","score":2},{"text":"No, pero lo han insinuado","score":1},{"text":"Nunca","score":0}],"help":"Las amenazas deben tomarse en serio y requieren protección."},
+      {"id":"f4","text":"¿Sientes miedo cuando la otra persona se enoja?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"El miedo a la reacción puede limitar tu libertad y seguridad."},
+      {"id":"f5","text":"¿Has tenido que ocultar moretones o heridas provocadas por alguien?","options":[{"text":"Sí","score":3},{"text":"Alguna vez","score":2},{"text":"No, pero lo he pensado","score":1},{"text":"Nunca","score":0}],"help":"Ocultar lesiones es una señal de vergüenza y miedo."},
+      {"id":"f6","text":"¿Te ha tirado cosas o golpeado paredes durante discusiones?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"La violencia indirecta también genera temor."},
+      {"id":"f7","text":"¿Te ha obligado a quedarte en casa o impedirte salir después de una pelea?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"No","score":0},{"text":"Nunca","score":0}],"help":"Impedir la movilidad es una forma de control físico."},
+      {"id":"f8","text":"¿Te ha impedido buscar atención médica o hablar con alguien sobre una lesión?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"No","score":0},{"text":"Nunca","score":0}],"help":"Obstruir la búsqueda de ayuda incrementa el riesgo."},
+      {"id":"f9","text":"¿Tienes miedo de que alguna discusión termine en agresión física?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"El miedo persistente requiere atención prioritaria."},
+      {"id":"f10","text":"¿Has sentido que te pide disculpas pero luego vuelve a hacerlo?","options":[{"text":"Sí, muchas veces","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Ciclos de disculpas y violencia son comunes en relaciones abusivas."}
+    ],
+    "maxScore": 30,
+    "thresholds": {"low":0,"moderate":7,"high":15}
+  },
+
+  {
+    "id": "sexual",
+    "title": "Cuestionario de Violencia Sexual",
+    "description": "Reconoce situaciones de presión, abuso o falta de consentimiento.",
+    "questions": [
+      {"id":"s1","text":"¿Te han tocado o besado sin tu consentimiento?","options":[{"text":"Sí, varias veces","score":3},{"text":"Alguna vez","score":2},{"text":"No","score":0},{"text":"Prefiero no decirlo","score":1}],"help":"Contacto no consentido es una forma grave de violencia sexual."},
+      {"id":"s2","text":"¿Te han presionado para tener relaciones cuando no querías?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"No","score":0},{"text":"Prefiero no responder","score":1}],"help":"La presión sexual niega tu derecho a decir no."},
+      {"id":"s3","text":"¿Sientes que no puedes negarte a tener relaciones por miedo a una reacción negativa?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"No tener espacio para negarte es pérdida de autonomía sexual."},
+      {"id":"s4","text":"¿Te han hecho comentarios sexuales que te incomodan?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Comentarios invasivos afectan tu bienestar y límites."},
+      {"id":"s5","text":"¿Has sentido que usan tus emociones para convencerte de tener relaciones?","options":[{"text":"Sí, muchas veces","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"La manipulación emocional en sexualidad es una forma de abuso."},
+      {"id":"s6","text":"¿Tu pareja te ha hecho sentir culpable por no querer tener intimidad?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"La culpa inducida coarta tu consentimiento."},
+      {"id":"s7","text":"¿Te han grabado o fotografiado sin tu consentimiento?","options":[{"text":"Sí","score":3},{"text":"No","score":0},{"text":"No estoy segura","score":1}],"help":"Grabaciones sin consentimiento vulneran tu intimidad y puede ser delito."},
+      {"id":"s8","text":"¿Te han hecho sentir miedo o vergüenza al hablar de temas sexuales?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"La vergüenza inducida limita tu derecho a decidir."},
+      {"id":"s9","text":"¿Has sentido que tu cuerpo no te pertenece completamente?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Sentir pérdida de control sobre tu cuerpo es extremadamente serio."},
+      {"id":"s10","text":"¿Te gustaría recibir información sobre consentimiento y derechos sexuales?","options":[{"text":"Sí","score":0},{"text":"Tal vez","score":0},{"text":"No","score":0}],"help":"Indicar interés es una puerta para ofrecer recursos y empoderamiento."}
+    ],
+    "maxScore": 27,
+    "thresholds": {"low":0,"moderate":7,"high":12}
+  },
+
+  {
+    "id": "economica",
+    "title": "Cuestionario de Violencia Económica",
+    "description": "Detecta control financiero o manipulación con el dinero.",
+    "questions": [
+      {"id":"e1","text":"¿Tienes control sobre tu dinero y tus gastos?","options":[{"text":"Siempre","score":0},{"text":"A veces","score":1},{"text":"Rara vez","score":2},{"text":"Nunca","score":3}],"help":"La independencia económica protege tu autonomía."},
+      {"id":"e2","text":"¿Tu pareja o familiar te pide cuentas de lo que compras o gastas?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Controlar gastos es una forma de vigilancia económica."},
+      {"id":"e3","text":"¿Te han hecho sentir culpable por gastar en ti misma?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"La culpa inducida limita tu derecho al autocuidado."},
+      {"id":"e4","text":"¿Dependes económicamente de alguien que usa eso para controlarte?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"No","score":0},{"text":"No aplica","score":0}],"help":"La dependencia económica puede usarse como mecanismo de control."},
+      {"id":"e5","text":"¿Te impiden trabajar o estudiar para no perder control sobre ti?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"No","score":0},{"text":"Nunca","score":0}],"help":"Impedir tu desarrollo es una forma grave de control."},
+      {"id":"e6","text":"¿Te han quitado dinero o tarjetas sin tu consentimiento?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"No","score":0},{"text":"Nunca","score":0}],"help":"Quitar acceso a recursos es abuso económico."},
+      {"id":"e7","text":"¿Debes pedir permiso para hacer compras básicas o personales?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Tener que pedir permiso limita tu autonomía cotidiana."},
+      {"id":"e8","text":"¿Te hacen sentir que no contribuyes “lo suficiente” al hogar?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Culpabilizar por la contribución económica es manipulación."},
+      {"id":"e9","text":"¿Han tomado decisiones económicas importantes sin consultarte?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Tomar decisiones por ti reduce tu poder sobre la vida compartida."},
+      {"id":"e10","text":"¿Te gustaría recibir asesoría para manejar tus finanzas con independencia?","options":[{"text":"Sí","score":0},{"text":"Tal vez","score":0},{"text":"No","score":0}],"help":"Saber gestionar finanzas aumenta tu autonomía."}
+    ],
+    "maxScore": 30,
+    "thresholds": {"low":0,"moderate":7,"high":15}
+  },
+
+  {
+    "id": "simbolica",
+    "title": "Cuestionario de Violencia Simbólica o de Control",
+    "description": "Identifica formas sutiles de control, desvalorización social y digital.",
+    "questions": [
+      {"id":"si1","text":"¿Tu pareja revisa tus redes sociales o tu celular sin permiso?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Vigilar tu vida digital violenta tu privacidad."},
+      {"id":"si2","text":"¿Te ha pedido eliminar amistades o dejar de hablar con ciertas personas?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"No","score":0},{"text":"Nunca","score":0}],"help":"Aislar redes afecta tu soporte social."},
+      {"id":"si3","text":"¿Te hace sentir inferior por tus estudios, trabajo o forma de pensar?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Menospreciar tus logros es forma de violencia simbólica."},
+      {"id":"si4","text":"¿Te compara con otras personas de manera negativa?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Comparaciones negativas perjudican la autoestima."},
+      {"id":"si5","text":"¿Te dice cómo vestirte o cómo comportarte en público?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Controlar tu apariencia es un modo de dominio social."},
+      {"id":"si6","text":"¿Sientes que te controla a través de la religión, los hijos o la moral?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Usar valores o creencias para controlar es abuso emocional."},
+      {"id":"si7","text":"¿Te ha hecho sentir vergüenza o ridículo frente a otros?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"Humillar en público es violencia simbólica."},
+      {"id":"si8","text":"¿Te ha impedido participar en actividades, reuniones o grupos sociales?","options":[{"text":"Sí","score":3},{"text":"A veces","score":2},{"text":"No","score":0},{"text":"Nunca","score":0}],"help":"Limitar tu participación reduce tus redes de apoyo."},
+      {"id":"si9","text":"¿Sientes que te manipulan emocionalmente usando frases como “si me amaras harías esto”?","options":[{"text":"Siempre","score":3},{"text":"A veces","score":2},{"text":"Rara vez","score":1},{"text":"Nunca","score":0}],"help":"El chantaje emocional coarta tu libertad."},
+      {"id":"si10","text":"¿Te gustaría aprender sobre límites sanos y autonomía personal?","options":[{"text":"Sí","score":0},{"text":"Tal vez","score":0},{"text":"No","score":0}],"help":"Solicitar información es una decisión importante para cuidarte."}
+    ],
+    "maxScore": 30,
+    "thresholds": {"low":0,"moderate":7,"high":15}
+  }
+]

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alerta Violeta - Cuestionarios</title>
+  <link rel="stylesheet" href="css/test.css" />
+</head>
+<body>
+  <main class="tv-container">
+    <header class="tv-header">
+      <h1>ALERTA VIOLETA</h1>
+      <p class="subtitle">Elige la categoría con la que más te identificas y responde con sinceridad. Tus respuestas son confidenciales.</p>
+    </header>
+
+    <nav class="category-list" id="categoryList">
+      <!-- categorías cargadas por JS -->
+    </nav>
+
+    <section class="test-area" id="testArea" aria-live="polite">
+      <div class="intro" id="intro">
+        <p>Selecciona una categoría para comenzar. Si estás en peligro ahora, llama a emergencias locales.</p>
+      </div>
+
+      <div class="card" id="questionCard" hidden>
+        <div class="progress" id="progress">Pregunta 1 / 10</div>
+        <div class="help-message" id="helpMessage">Mensaje informador de apoyo</div>
+        <h2 class="question-text" id="questionText">Pregunta</h2>
+
+        <ul class="options-list" id="optionsList">
+          <!-- opciones se renderizan aquí -->
+        </ul>
+
+        <div class="controls">
+          <button id="prevBtn" class="btn secondary">Anterior</button>
+          <button id="nextBtn" class="btn primary">Siguiente</button>
+          <button id="quitBtn" class="btn ghost">Salir rápido</button>
+        </div>
+      </div>
+
+      <div class="result-card card" id="resultCard" hidden>
+        <h3>Resultado</h3>
+        <div id="resultSummary"></div>
+        <div class="result-actions" id="resultActions"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/test.js" defer></script>
+</body>
+</html>

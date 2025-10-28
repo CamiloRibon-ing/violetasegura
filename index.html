@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Prevención y Apoyo - Violencia de Género</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="recursos/WhatsApp Image 2025-10-28 at 12.06.56 PM.jpeg">
+  <meta name="description" content="Proyecto de trabajo social para detección, prevención y acompañamiento en situaciones de violencia de género. Autoevaluación y asesoría.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Prevención y Apoyo</h1>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#mision">Misión</a>
+        <a href="#vision">Visión</a>
+        <a href="/test.ui.html">Autoevaluación</a>
+        <a href="#chat">Asesor</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO: deja el espacio para que pongas la imagen (usa hero.jpg o cambia en CSS) -->
+  <section class="hero">
+    <div class="hero-image" role="img" aria-label="Imagen principal - sustituir por la tuya"></div>
+    <div class="hero-content container">
+      <h2>Un espacio de contención y orientación</h2>
+      <p>Detección, prevención y acompañamiento en situaciones de violencia de género. Si estás en riesgo, busca ayuda urgente.</p>
+      <a class="cta" href="#test" id="start-test-btn">Realizar autoevaluación</a>
+    </div>
+  </section>
+
+  <main class="container main-grid">
+    <section class="content-column">
+      <article id="mision" class="card">
+        <h3>Misión</h3>
+        <p>
+          Brindar apoyo, información y orientación especializada a personas que atraviesan o
+          están en riesgo de violencia de género. Acompañamos con recursos, derivaciones y seguimiento
+          psicosocial para promover la seguridad, autonomía y el empoderamiento.
+        </p>
+      </article>
+
+      <article id="vision" class="card">
+        <h3>Visión</h3>
+        <p>
+          Ser un referente accesible y humano en la prevención y atención de la violencia de género,
+          contribuyendo a una sociedad libre de violencia, donde la igualdad, la justicia y la dignidad
+          de las personas sean prioridad.
+        </p>
+      </article>
+
+      <!-- ALERTA VIOLETA: UI del test inyectada dinámicamente por el script -->
+      <section id="test" class="card test-section" aria-labelledby="test-title">
+        <h3 id="test-title">Autoevaluación - Elige una categoría</h3>
+        <p class="muted">Selecciona la categoría con la que más te identifiques para comenzar el cuestionario. Tus respuestas son confidenciales.</p>
+
+        <!-- CONTENEDOR donde se inyectan los botones de categoría -->
+        <nav class="category-list" id="categoryList" aria-label="Seleccionar categoría"></nav>
+
+        <!-- Área dinámica del test (preguntas, ayuda, progreso) -->
+        <div id="testArea">
+          <div class="card" id="intro">
+            <p>Selecciona una categoría para comenzar. Si estás en peligro ahora, llama a emergencias locales.</p>
+          </div>
+
+          <div class="card" id="questionCard" hidden>
+            <div class="progress" id="progress">Pregunta 1 / 10</div>
+            <div class="help-message" id="helpMessage">Mensaje informador de apoyo</div>
+            <h2 class="question-text" id="questionText">Pregunta</h2>
+
+            <ul class="options-list" id="optionsList" role="list"></ul>
+
+            <div class="controls">
+              <button id="prevBtn" class="btn secondary">Anterior</button>
+              <button id="nextBtn" class="btn primary">Siguiente</button>
+            </div>
+          </div>
+
+          <div class="result-card card" id="resultCard" hidden>
+            <h3>Resultado</h3>
+            <div id="resultSummary"></div>
+            <div class="result-actions" id="resultActions"></div>
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+    <aside class="sidebar-column" id="sidebar">
+      <div class="card compact-card">
+        <h4>Contacto rápido</h4>
+        <p class="muted small">Si estás en peligro inminente, llama a emergencias locales inmediatamente.</p>
+        <div class="quick-actions">
+          <a class="btn outline block" href="tel:000">Llamar emergencias</a>
+          <a class="btn outline block" href="mailto:asesoria@ejemplo.org">Enviar correo al asesor</a>
+        </div>
+      </div>
+
+      <div id="chat" class="card chat-card" aria-labelledby="chat-title">
+        <h4 id="chat-title">Chat con asesor</h4>
+        <p id="chat-status" class="muted small">El chat se activa después de completar la autoevaluación.</p>
+
+        <div id="chat-widget" class="chat-widget disabled" aria-hidden="true">
+          <div class="chat-messages" id="messages" role="log" aria-live="polite"></div>
+
+          <form id="chat-form" class="chat-form" onsubmit="return false;" aria-label="Enviar mensaje al asesor">
+            <input type="text" id="chat-input" placeholder="Escribe tu mensaje..." aria-label="Mensaje" />
+            <button id="send-msg" class="btn primary" type="button">Enviar</button>
+          </form>
+
+          <div class="chat-footer">
+            <button id="connect-advisor" class="btn outline small">Contactar por email</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card resources-card">
+       <h4>Recursos (Colombia)</h4>
+  <ul>
+    <li><a href="tel:123" aria-label="Llamar 123" rel="nofollow">Emergencias 123 (24/7)</a></li>
+    <li><a href="tel:155" aria-label="Llamar 155" rel="nofollow">Línea 155 — orientación a mujeres (24/7)</a></li>
+    <li><a href="tel:122" aria-label="Llamar 122" rel="nofollow">Línea 122 — Fiscalía (denuncias 24/7)</a></li>
+    <li><a href="tel:141" aria-label="Llamar 141 ICBF" rel="nofollow">Línea 141 — ICBF (protección a NNA 24/7)</a></li>
+    <li>
+      Línea Púrpura Bogotá:
+      <a href="tel:018000112137" aria-label="Llamar 018000112137" rel="nofollow">01 8000 112 137</a>
+      ·
+      <a href="https://wa.me/573007551846" target="_blank" rel="noopener">WhatsApp 300 755 1846</a>
+    </li>
+  </ul>
+  <p class="muted small">
+    Si no estás en Bogotá, marca <strong>123</strong> para emergencias o consulta las líneas de tu alcaldía/gobernación.
+  </p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer container">
+    <p class="muted small">Esta plataforma ofrece orientación inicial. Para atención profesional, sigue las derivaciones indicadas por un/a asesor/a.</p>
+  </footer>
+
+  <!-- Inline script: integra el comportamiento del test y el botón dinámico de WhatsApp sin tocar tu CSS -->
+  <script>
+  (function () {
+    const DATA_URL = 'questionnaires.json'; // Asegúrate de que el JSON esté accesible en esta ruta
+    const ADVISOR_NUMBERS = ['573044952240', '573201234567','573159876543']; // Reemplaza por los teléfonos reales (solo dígitos con código de país)
+
+    let questionnaires = [];
+    let currentQ = null;
+    let currentIndex = 0;
+    let answers = {};
+    let lastEvaluation = null;
+
+    // Element refs
+    const categoryList = document.getElementById('categoryList');
+    const intro = document.getElementById('intro');
+    const questionCard = document.getElementById('questionCard');
+    const progressEl = document.getElementById('progress');
+    const helpMessage = document.getElementById('helpMessage');
+    const questionText = document.getElementById('questionText');
+    const optionsList = document.getElementById('optionsList');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const resultCard = document.getElementById('resultCard');
+    const resultSummary = document.getElementById('resultSummary');
+    const resultActions = document.getElementById('resultActions');
+
+    document.addEventListener('DOMContentLoaded', init);
+
+    async function init() {
+      await loadData();
+      renderCategoryButtons();
+      setupControls();
+    }
+
+    async function loadData() {
+      try {
+        const res = await fetch(DATA_URL);
+        if (!res.ok) throw new Error('JSON no encontrado');
+        questionnaires = await res.json();
+      } catch (e) {
+        console.error('Error cargando questionnaires.json', e);
+        intro.innerHTML = '<p class="muted small">No se pudieron cargar los cuestionarios. Intenta más tarde.</p>';
+      }
+    }
+
+    function renderCategoryButtons() {
+      if (!Array.isArray(questionnaires) || !questionnaires.length) return;
+      categoryList.innerHTML = '';
+      questionnaires.forEach(q => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'category-btn';
+        b.textContent = q.title;
+        b.title = q.description || '';
+        b.addEventListener('click', () => selectCategory(q.id, b));
+        categoryList.appendChild(b);
+      });
+    }
+
+    function selectCategory(id, btnEl) {
+      document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+      btnEl.classList.add('active');
+
+      currentQ = questionnaires.find(x => x.id === id);
+      currentIndex = 0;
+      answers = {};
+      intro.hidden = true;
+      questionCard.hidden = false;
+      resultCard.hidden = true;
+      renderQuestion();
+      // scroll to test area for better UX
+      document.getElementById('test').scrollIntoView({behavior:'smooth'});
+    }
+
+    function renderQuestion() {
+      if (!currentQ) return;
+      const q = currentQ.questions[currentIndex];
+      progressEl.textContent = `Pregunta ${currentIndex + 1} / ${currentQ.questions.length}`;
+      questionText.textContent = q.text;
+      helpMessage.textContent = q.help || defaultHelpForCategory(currentQ.id, currentIndex);
+
+      optionsList.innerHTML = '';
+      q.options.forEach((opt, idx) => {
+        const li = document.createElement('li');
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'option-btn';
+        btn.textContent = opt.text;
+        if (answers[q.id] === idx) btn.classList.add('selected');
+        btn.addEventListener('click', () => {
+          answers[q.id] = idx;
+          optionsList.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+          btn.classList.add('selected');
+        });
+        li.appendChild(btn);
+        optionsList.appendChild(li);
+      });
+
+      prevBtn.disabled = currentIndex === 0;
+      nextBtn.textContent = currentIndex === currentQ.questions.length - 1 ? 'Enviar' : 'Siguiente';
+    }
+
+    function defaultHelpForCategory(catId, idx) {
+      const generic = {
+        psicologica: [
+          "Recuerda: tus emociones importan. Contestar con honestidad ayuda a identificar señales.",
+          "Hablar de pequeños hechos a veces revela patrones. Respira y continúa."
+        ],
+        fisica: [
+          "Si en algún momento sientes que estás en peligro, llama a emergencias ahora.",
+          "Anota fechas o hechos importantes si puedes hacerlo con seguridad."
+        ],
+        sexual: [
+          "Tu cuerpo y tu consentimiento te pertenecen. Si prefieres no responder, está bien.",
+          "Si te incomoda alguna pregunta, puedes avanzar y pedir orientación luego."
+        ],
+        economica: [
+          "La independencia económica es clave para la autonomía; anota si te resulta difícil.",
+          "Solicitar asesoría financiera puede ser un primer paso seguro."
+        ],
+        simbolica: [
+          "Las formas sutiles de control también dañan; validamos lo que sientes.",
+          "Aprender límites saludables ayuda a proteger tu espacio personal."
+        ]
+      };
+      const arr = generic[catId] || ["Tómate tu tiempo. Responde según cómo te sientas."];
+      return arr[idx % arr.length];
+    }
+
+    function setupControls() {
+      nextBtn.addEventListener('click', onNext);
+      prevBtn.addEventListener('click', onPrev);
+      // quick exit not included here to maintain your structure (you removed "Salir rápido")
+    }
+
+    function onNext() {
+      const q = currentQ.questions[currentIndex];
+      if (typeof answers[q.id] === 'undefined') {
+        helpMessage.textContent = 'Por favor selecciona una opción para continuar — tómate tu tiempo.';
+        helpMessage.style.border = '1px solid rgba(255,120,120,0.6)';
+        setTimeout(() => helpMessage.style.border = '', 1500);
+        return;
+      }
+      if (currentIndex < currentQ.questions.length - 1) {
+        currentIndex++;
+        renderQuestion();
+      } else {
+        evaluateCurrent();
+      }
+    }
+
+    function onPrev() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        renderQuestion();
+      }
+    }
+
+    function evaluateCurrent() {
+      let total = 0;
+      let max = currentQ.maxScore || (currentQ.questions.length * 3);
+      let redFlags = [];
+      currentQ.questions.forEach(q => {
+        const selIdx = answers[q.id];
+        const opt = q.options[selIdx];
+        const sc = opt && typeof opt.score === 'number' ? opt.score : 0;
+        total += sc;
+        // mark critical answers as red flags (score >=3)
+        if (sc >= 3) redFlags.push({ qid: q.id, text: q.text, answer: opt.text });
+      });
+
+      let nivel = 'bajo';
+      if (redFlags.length > 0) nivel = 'alto';
+      else {
+        const thr = currentQ.thresholds || { low:0, moderate:7, high:16 };
+        if (total >= (currentQ.thresholds?.high || thr.high)) nivel = 'alto';
+        else if (total >= (currentQ.thresholds?.moderate || thr.moderate)) nivel = 'moderado';
+        else nivel = 'bajo';
+      }
+
+      lastEvaluation = {
+        total, max, nivel, redFlags,
+        questionnaire: currentQ.id,
+        questionnaireTitle: currentQ.title || currentQ.id,
+        timestamp: new Date().toISOString()
+      };
+
+      showResult({ total, max, nivel, redFlags });
+      // activate chat widget in sidebar if present
+      tryEnableChat();
+    }
+
+    function showResult({ total, max, nivel, redFlags }) {
+      questionCard.hidden = true;
+      resultCard.hidden = false;
+      resultSummary.innerHTML = `<p class="small">Puntaje: <strong>${total}</strong> de ${max}.</p>
+        <p class="small">Nivel estimado: <strong>${nivel.toUpperCase()}</strong></p>`;
+
+      if (redFlags.length > 0) {
+        const list = redFlags.map(r => `<li><strong>${r.answer}</strong> — ${r.text}</li>`).join('');
+        resultSummary.innerHTML += `<div class="result-level" style="background:#fff0f0;border:1px solid rgba(229,57,53,0.12);color:#9b2323">Se detectaron señales importantes:</div><ul>${list}</ul>`;
+      }
+
+      // Actions: Contactar por WhatsApp (dynamic) + copiar resumen
+      resultActions.innerHTML = '';
+      const contactBtn = document.createElement('a');
+      contactBtn.href = '#';
+      contactBtn.className = 'btn-action';
+      contactBtn.textContent = 'Contactar por WhatsApp';
+      contactBtn.addEventListener('click', (e) => { e.preventDefault(); openContactModalWhatsApp(); });
+      resultActions.appendChild(contactBtn);
+
+      const copyBtn = document.createElement('a');
+      copyBtn.href = '#';
+      copyBtn.className = 'btn-action';
+      copyBtn.style.background = '#888';
+      copyBtn.textContent = 'Copiar resumen';
+      copyBtn.addEventListener('click', (e) => { e.preventDefault(); copySummaryToClipboard(); });
+      resultActions.appendChild(copyBtn);
+
+      // show resources link for non-high level
+      if (nivel !== 'alto') {
+        const resBtn = document.createElement('a');
+        resBtn.href = '#recursos';
+        resBtn.className = 'btn-action';
+        resBtn.style.background = 'transparent';
+        resBtn.style.border = '1px solid rgba(0,0,0,0.06)';
+        resBtn.style.color = 'var(--text)';
+        resBtn.textContent = 'Ver recursos';
+        resultActions.appendChild(resBtn);
+      }
+    }
+
+    function tryEnableChat() {
+      const chatWidget = document.getElementById('chat-widget');
+      const chatStatus = document.getElementById('chat-status');
+      if (!chatWidget) return;
+      chatWidget.classList.remove('disabled');
+      chatWidget.setAttribute('aria-hidden', 'false');
+      chatStatus.textContent = 'Chat activado. Un/a asesor/a estará disponible.';
+      // optionally focus chat input
+      const input = document.getElementById('chat-input');
+      if (input) input.focus();
+    }
+
+    // Build message summary for WhatsApp
+   function buildSummaryMessage(payload) {
+  // payload: { caseId, questionnaireTitle, total, max, nivel, redFlags[], contact:{name,phone,consent}, timestamp }
+  const bullet = (t) => `• ${t}`;
+  const nivelEmoji = { bajo: '🟢', moderado: '🟠', alto: '🔴' }[payload.nivel] || '';
+
+  const encabezado = [
+    `*ALERTA VIOLETA* — caso *${payload.caseId}*`,
+    `*Cuestionario:* ${payload.questionnaireTitle}`,
+    `*Puntaje:* ${payload.total} / ${payload.max}`,
+    `*Nivel de riesgo:* ${nivelEmoji} *${payload.nivel.toUpperCase()}*`,
+  ];
+
+  const senales = (payload.redFlags && payload.redFlags.length)
+    ? ['*Señales identificadas:*', ...payload.redFlags.map((r, i) => bullet(`${i + 1}. ${r.answer} — ${r.text}`))]
+    : ['Sin señales críticas declaradas en las respuestas.'];
+
+  const recomendacion =
+    payload.nivel === 'alto' ? [
+      '*Recomendación inicial:*',
+      bullet('Contactar a la persona a la mayor brevedad.'),
+      bullet('Explorar plan de seguridad y red de apoyo.')
+    ] : payload.nivel === 'moderado' ? [
+      '*Recomendación inicial:*',
+      bullet('Agendar orientación y monitoreo de señales.')
+    ] : [
+      '*Recomendación inicial:*',
+      bullet('Entregar recursos educativos y vías de contacto.')
+    ];
+
+  const contacto = [
+    '*Datos de contacto de la usuaria:*',
+    bullet(`Nombre: ${payload.contact?.name || 'No proporcionado'}`),
+    bullet(`Teléfono: ${payload.contact?.phone || 'No proporcionado'}`),
+    bullet(`Consentimiento para contacto: ${payload.contact?.consent ? 'Sí' : 'No'}`),
+    bullet(`Fecha y hora: ${payload.timestamp}`)
+  ];
+
+  const pie = ['_Mensaje sensible. Usar únicamente para la atención del caso._'];
+
+  return [
+    ...encabezado, '',
+    ...senales, '',
+    ...recomendacion, '',
+    ...contacto, '',
+    ...pie
+  ].join('\n');
+}
+
+
+    function openWhatsAppToNumber(numberDigitsOnly, message) {
+      const encoded = encodeURIComponent(message);
+      const url = `https://wa.me/${numberDigitsOnly}?text=${encoded}`;
+      window.open(url, '_blank');
+    }
+
+    // Modal dialog creation (simple, inline styles so it displays even if CSS doesn't include modal styles)
+    function openContactModalWhatsApp() {
+      if (!lastEvaluation) {
+        alert('Primero completa una autoevaluación para contactar al asesor.');
+        return;
+      }
+      // build modal
+      if (document.getElementById('contactModal')) {
+        document.getElementById('contactModal').style.display = 'flex';
+        return;
+      }
+      const modal = document.createElement('div');
+      modal.id = 'contactModal';
+      Object.assign(modal.style, {
+        position: 'fixed', inset: '0', display: 'flex', alignItems: 'center', justifyContent: 'center',
+        background: 'rgba(0,0,0,0.5)', zIndex: 9999
+      });
+      const inner = document.createElement('div');
+      inner.className = 'modal-inner';
+      Object.assign(inner.style, {
+        background: '#fff', padding: '18px', borderRadius: '12px', maxWidth: '520px', width: '92%', boxShadow: '0 18px 40px rgba(20,30,80,0.12)'
+      });
+
+      inner.innerHTML = `
+        <h3 style="margin-top:0;">Contactar asesor por WhatsApp</h3>
+        <p class="small">Si autorizas, se abrirá WhatsApp con un mensaje prellenado que incluye un resumen de tu evaluación. El/La asesor/a podrá contactarte por el número que indiques.</p>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:12px;">
+          <input id="contactName" placeholder="Tu nombre (opcional)" style="padding:10px;border-radius:8px;border:1px solid #E6EDF8;">
+          <input id="contactPhone" placeholder="Número con código de país (ej. 569XXXXXXXX)" style="padding:10px;border-radius:8px;border:1px solid #E6EDF8;">
+          <label style="display:flex;gap:8px;align-items:center;">
+            <input id="contactConsent" type="checkbox">
+            <span class="small">Autorizo que se comparta este resumen con el/la asesor/a para que me contacten por WhatsApp.</span>
+          </label>
+          <label class="small">Elegir asesor (opcional):</label>
+          <div id="advisorList" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
+          <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px;">
+            <button id="contactCancel" class="btn ghost">Cancelar</button>
+            <button id="contactSend" class="btn primary">Abrir WhatsApp</button>
+          </div>
+        </div>
+      `;
+      modal.appendChild(inner);
+      document.body.appendChild(modal);
+
+      // render advisors
+      const advisorList = inner.querySelector('#advisorList');
+      ADVISOR_NUMBERS.forEach((num, idx) => {
+        const label = document.createElement('label');
+        label.className = 'advisor-option';
+        const radio = document.createElement('input');
+        radio.type = 'radio';
+        radio.name = 'advisorOption';
+        radio.value = num;
+        if (idx === 0) radio.checked = true;
+        const span = document.createElement('span');
+        span.textContent = `Asesor ${idx + 1} (${formatPhonePretty(num)})`;
+        label.appendChild(radio);
+        label.appendChild(span);
+        advisorList.appendChild(label);
+      });
+
+      inner.querySelector('#contactCancel').addEventListener('click', () => modal.remove());
+      inner.querySelector('#contactSend').addEventListener('click', () => {
+        const name = inner.querySelector('#contactName').value.trim();
+        const phone = inner.querySelector('#contactPhone').value.trim();
+        const consent = inner.querySelector('#contactConsent').checked;
+        if (!phone) { alert('Por favor ingresa tu número de teléfono con código de país.'); return; }
+        if (!consent) { alert('Debes autorizar el contacto para que podamos abrir WhatsApp con tu resumen.'); return; }
+        const selected = inner.querySelector('input[name="advisorOption"]:checked');
+        const advisorNumber = selected ? selected.value : ADVISOR_NUMBERS[0];
+
+        const payload = {
+          caseId: `${currentQ.id}_${Date.now()}`,
+          questionnaireTitle: currentQ.title || currentQ.id,
+          total: lastEvaluation.total,
+          max: lastEvaluation.max,
+          nivel: lastEvaluation.nivel,
+          redFlags: lastEvaluation.redFlags,
+          contact: { name, phone, consent },
+          timestamp: lastEvaluation.timestamp
+        };
+        const message = buildSummaryMessage(payload);
+        const advisorDigits = String(advisorNumber).replace(/[^0-9]/g, '');
+        // close modal then open WhatsApp
+        modal.remove();
+        openWhatsAppToNumber(advisorDigits, message);
+      });
+    }
+
+    function formatPhonePretty(num) {
+      const s = String(num);
+      // naive formatting: group last digits for readability
+      return '+' + s;
+    }
+
+    async function copySummaryToClipboard() {
+      if (!lastEvaluation) return;
+      const payload = {
+        caseId: `${currentQ.id}_${Date.now()}`,
+        questionnaireTitle: currentQ.title || currentQ.id,
+        total: lastEvaluation.total,
+        max: lastEvaluation.max,
+        nivel: lastEvaluation.nivel,
+        redFlags: lastEvaluation.redFlags,
+        timestamp: lastEvaluation.timestamp,
+        contact: { name: '', phone: '', consent: false }
+      };
+      const txt = buildSummaryMessage(payload);
+      try {
+        await navigator.clipboard.writeText(txt);
+        alert('Resumen copiado al portapapeles. Puedes pegarlo en WhatsApp o compartirlo con quien prefieras.');
+      } catch (err) {
+        alert('No fue posible copiar automáticamente; puedes seleccionar y copiar manualmente el texto del resultado.');
+      }
+    }
+
+    // provide a simple resources view appended to resultSummary
+    function showResources() {
+      const html = `
+        <h4>Recursos recomendados</h4>
+        <ul>
+          <li><a href="#" target="_blank">Línea local de atención</a></li>
+          <li><a href="#" target="_blank">Guía de plan de seguridad</a></li>
+          <li><a href="#" target="_blank">Centros de atención psicosocial</a></li>
+        </ul>`;
+      resultSummary.insertAdjacentHTML('beforeend', html);
+    }
+
+  })();
+  </script>
+
+  <!-- Mantengo tu script original si depende de otras funciones; se puede eliminar si no es necesario -->
+  <script src="/js/script.js" defer></script>
+</body>
+</html>
